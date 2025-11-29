@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Sentiment Analysis</h1>
+            <p>Enter your text below to analyze its sentiment.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <textarea id="textInput"
+                    placeholder="Type your review here... (e.g., 'I loved this product!')"></textarea>
+            </div>
+            <button id="analyzeBtn">Analyze Sentiment</button>
+
+            <div id="result" class="result-container hidden">
+                <div class="sentiment-box">
+                    <span id="sentimentIcon"></span>
+                    <h2 id="sentimentLabel"></h2>
+                </div>
+                <p class="confidence">Confidence: <span id="confidenceScore"></span></p>
+            </div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
